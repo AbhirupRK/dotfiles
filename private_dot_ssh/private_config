@@ -20,9 +20,9 @@ Host arrhenius
   Hostname login.hpc.arrhenius.naiss.se
   User abhirup
   IdentityFile ~/.ssh/id_ed25519
-# ControlMaster auto
-# ControlPath ~/.ssh/control-%r@%h:%p
-# ControlPersist yes
+  ControlMaster auto
+  ControlPath ~/.ssh/control-%r@%h:%p
+  ControlPersist 4h
 # ServerAliveInterval 60
 # ServerAliveCountMax 3
 
